@@ -1,0 +1,6 @@
+{
+  "name": "Sortdesk",
+  "description": "Drag and drop bulk Outlook .msg and .eml emails to automatically extract attachments and organize them into company folders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
